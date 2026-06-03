@@ -1,0 +1,83 @@
+{
+  "findings": [
+    {
+      "code": "MISSING_REPOSITORY_STRUCTURE",
+      "message": "The file does not clearly describe important repository paths.",
+      "recommendation": "Add a repository structure section listing key directories and their purpose.",
+      "severity": "medium",
+      "title": "Repository structure guidance is missing"
+    },
+    {
+      "code": "MISSING_SETUP_COMMANDS",
+      "message": "The file does not give agents a concrete setup path.",
+      "recommendation": "Add setup commands that can be copied directly.",
+      "severity": "high",
+      "title": "Setup commands are missing"
+    },
+    {
+      "code": "MISSING_TEST_COMMANDS",
+      "message": "The file does not identify how agents should verify behavior.",
+      "recommendation": "Add the focused and full test commands expected before completion.",
+      "severity": "high",
+      "title": "Test commands are missing"
+    },
+    {
+      "code": "MISSING_BUILD_OR_LINT_COMMANDS",
+      "message": "The file does not include build, lint, typecheck, or compile commands.",
+      "recommendation": "Add the relevant build/lint/typecheck command for this repository.",
+      "severity": "medium",
+      "title": "Build or lint commands are missing"
+    },
+    {
+      "code": "MISSING_CODING_RULES",
+      "message": "The file does not explain local coding conventions.",
+      "recommendation": "Add concise coding rules that tell agents how to preserve existing style.",
+      "severity": "medium",
+      "title": "Coding rules are missing"
+    },
+    {
+      "code": "MISSING_SECURITY_RULES",
+      "message": "The file does not give agents security constraints.",
+      "recommendation": "Add rules for secrets, credentials, sensitive logs, auth, and permission boundaries.",
+      "severity": "high",
+      "title": "Security rules are missing"
+    },
+    {
+      "code": "MISSING_FORBIDDEN_COMMANDS",
+      "message": "The file does not list destructive commands that require explicit approval.",
+      "recommendation": "Add a forbidden commands section with examples such as destructive filesystem, Git, database, and production commands.",
+      "severity": "high",
+      "title": "Forbidden or approval-required commands are missing"
+    },
+    {
+      "code": "MISSING_DEPENDENCY_POLICY",
+      "message": "The file does not define when agents may install or add dependencies.",
+      "recommendation": "Add a dependency policy covering package manager choice, lockfiles, and approval expectations.",
+      "severity": "medium",
+      "title": "Dependency install policy is missing"
+    },
+    {
+      "code": "MISSING_PR_CHECKLIST",
+      "message": "The file does not describe expected final evidence for a PR or change summary.",
+      "recommendation": "Add a PR checklist with validation evidence, risk notes, and rollback guidance.",
+      "severity": "medium",
+      "title": "Pull request checklist is missing"
+    },
+    {
+      "code": "WEAK_ACTIONABILITY",
+      "message": "The file is short or lacks concrete commands/checklists that agents can follow.",
+      "recommendation": "Add copyable commands, clear bullets, and explicit validation expectations.",
+      "severity": "medium",
+      "title": "Instructions are not actionable enough"
+    }
+  ],
+  "grade": "weak",
+  "passed_checks": [],
+  "path": "agentic-guard/tests/fixtures/weak_AGENTS.md",
+  "score": 0,
+  "summary": {
+    "disclaimer": "Heuristic readiness score only. This is not a formal security audit and does not prove that a repository is safe.",
+    "high_findings": 4,
+    "total_findings": 10
+  }
+}
